@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive 3D Desk Setup</title>
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- The import map tells the browser where to download Three.js from.
+       "three" is the main library, "three/addons/" holds extras like OrbitControls. -->
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+
+  <!-- The 3D canvas is placed inside this div by main.js -->
+  <div id="scene-container"></div>
+
+  <!-- Text and button shown on top of the 3D scene -->
+  <div id="ui">
+    <h1>3D Desk Setup</h1>
+    <p id="info-box">Click an object to interact with it.</p>
+    <button id="day-night-button">Switch to Night</button>
+    <p class="controls-help">
+      Drag: rotate &nbsp;|&nbsp; Right-drag: pan &nbsp;|&nbsp; Scroll: zoom
+    </p>
+  </div>
+
+  <!-- type="module" lets us use import/export between our JS files -->
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
