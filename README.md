@@ -4,10 +4,10 @@ CSCI452 Computer Graphics – Fall 2026 – Nile University
 Phase 1 Submission
 
 ## Team Members
-- [Member 1 name] – [ID]
-- [Member 2 name] – [ID]
-- [Member 3 name] – [ID]
-- [Member 4 name] – [ID]
+- Mohamed Magdy
+- Mohamed Wael
+- Mohamed Khaled
+- Menna Mahmoud
 
 ## Project Description
 An interactive 3D desk environment built with Three.js (WebGL).
